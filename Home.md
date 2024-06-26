@@ -2,4 +2,5 @@
 <ul>
  <li><a href="https://github.com/godnoseinto/godnoseinto/wiki/Programacion-orientada-a-objetos">Programacion orientada a objetos</a></li>
  <li><a href="https://github.com/godnoseinto/godnoseinto/wiki/Encapsulacion">Encapsulacion</a></li>
+ <li><a href="https://github.com/godnoseinto/godnoseinto/wiki/Herencia">Herencia</a></li>
 </ul>
