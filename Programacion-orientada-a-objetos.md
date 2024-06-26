@@ -13,13 +13,3 @@ public class Coche {
    }
 }
 ```
-
-<h2>Algunos lenguajes de programacion</h2>
-<p>Entre los lenguajes en los que puedes aplicar el paradigma POO se encuentran:</p>
-<ul>
- <li>Java</li>
- <li>Python</li>
- <li>Ruby</li>
- <li>C++</li>
- <li>Swift</li>
-</ul>
