@@ -3,13 +3,15 @@
 <p>En todo momento nos encontramos rodeados de objectos, tu taza de cafe, tu telefono, tu bicicleta, etc. Estos objectos tienen caracteristicas y comportamientos. Basado en lo anterior se modelan las entidades reales como "objectos", como por ejemplo esta definicion de un coche:<p/>
 
 ```Java
-class Coche
-   String marca
-   String modelo
-   String pais
+public class Coche {
+   private String marca;
+   private String modelo;
+   private String pais;
 
-   describir(Coche coche)
+   public String describir(Coche coche){
      return "Este coche es de la marca"+this.marca+" y su modelo es" + this.modelo+" ensamblado en " + this.pais
+   }
+}
 ```
 
 <h2>Algunos lenguajes de programacion</h2>
