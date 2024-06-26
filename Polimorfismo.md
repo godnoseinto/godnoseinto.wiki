@@ -23,5 +23,4 @@ El otro tipo utilizado comunmente en este tipo de polimorfismo es el multiple di
       }
     ```
 
-<p> Dada la anterior definicion es el compilador el que decidira cual de esos metodos se utilizara basandose en cual es el metodo declarado dentro del codigo; digamos que se colocamos suma(5,8) en este caso el metodo que se estaria invoncando seria el primero</p>
-   </li>
+<p> Dada la anterior definicion es el compilador el que decidira cual de esos metodos se utilizara basandose en cual es el metodo declarado dentro del codigo; digamos que se colocamos suma(5,8) en este caso el metodo que se estaria invoncando seria el primero</p></li>
