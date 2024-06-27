@@ -1,8 +1,4 @@
-
-
-     ```Java
-
-        x.getMetodoSingle();
-
-     ```
+```Java
+    x.getMetodoSingle();
+```
 
