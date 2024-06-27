@@ -2,7 +2,9 @@
 * <p>Polimorfismo de subtipos: este tipo de polimorfismo puede trabajarse de dos formas siendo la primera es el single dispatch es el cual decide cual de los metodos declarados se va a utilizar dada su definicion, por ejemplo tenemos:</p>
 
      ```Java
+
         x.getMetodoSingle();
+
      ```
 
 <p>el compilador en tiempo de ejecucion dependiendo si hay mas de este metodo declarado, sabra cual es el que se debe utilizar dependiendo del tipo de dato utilizado para x.
